@@ -4,6 +4,9 @@
 * [Java NIO 系列教程](http://ifeve.com/java-nio-all/) &nbsp;&nbsp; 作者：Jakob Jenkov，他的[网站](http://tutorials.jenkov.com/).  
 
 ### 2. 系统设计  
+* 时序图 
+
+  
 
 ### 3. NIO的用法  
 * [ByteBuffer用法](usage-bytebuffer) 
